@@ -1,13 +1,8 @@
----
-layout: default
-title: Privacy Policy
----
-
 # Privacy Policy
 
 **NeighbourMart** and **NeighbourMart Seller**
 
-Last updated: 8 August 2026
+Last updated: 18 August 2026
 
 ---
 
@@ -39,12 +34,11 @@ Shop names and addresses are shown publicly to shoppers, because that is the poi
 **Shoppers:** we ask for location to sort shops by distance and to fill in a delivery address. You
 can refuse — the app still works, and you can set a location manually on a map instead.
 
-**Shopkeepers:** the shop's location is stored so shoppers can find it. If you use delivery
-tracking, the delivery person's device reports its position while a delivery is in progress, so
-the shopper can follow it.
+**Shopkeepers:** the shop's location is stored so shoppers can find it. We use your location only
+while you set your shop on the map during registration.
 
-Both apps request background location for delivery tracking. It is used only while a delivery is
-active, never to build a history of where you go.
+We only use location while the app is open. Neither app collects location in the background or
+builds a history of where you go.
 
 ### Your orders
 
@@ -79,7 +73,6 @@ browsing activity outside the app. We do not sell or rent your data to anyone, f
 | Sign you in and keep you signed in | phone number, Firebase identifier |
 | Show nearby shops | location (or the one you pick manually) |
 | Place, fulfil and deliver orders | name, phone, delivery address, order contents |
-| Show live delivery progress | delivery person's location while a delivery is active |
 | Send order updates | notification token |
 | Show product and shop images | photos you upload |
 
