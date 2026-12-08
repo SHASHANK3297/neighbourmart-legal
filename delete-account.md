@@ -20,8 +20,8 @@ signed out. The deletion happens immediately.
 
 If you cannot open the app, or you have already uninstalled it, email
 **shashank3297@gmail.com** from the address you can reach us at, and tell us the **phone number
-on the account**. We need the number because it is the only thing that identifies an account —
-there is no username or email sign-in.
+on the account**, or the **Google email address** if you signed in with Google. One of these is
+what identifies an account — there are no usernames.
 
 We will confirm and complete the deletion within **30 days**.
 
@@ -31,6 +31,7 @@ We will confirm and complete the deletion within **30 days**.
 
 - Your **name**
 - Your **phone number**, which is also released so the number can be used to sign up again later
+- Your **email address**, if you signed in with Google
 - Your **saved addresses**
 - Your **notification token**, so the app stops being able to send you anything
 - Your **sessions**, so every signed-in device is logged out

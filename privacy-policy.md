@@ -2,7 +2,7 @@
 
 **NeighbourMart** and **NeighbourMart Seller**
 
-Last updated: 18 August 2026
+Last updated: 8 December 2026
 
 ---
 
@@ -16,13 +16,23 @@ Both are operated by the individual developer identified on the Google Play list
 
 ## What we collect
 
+### How you sign in
+
+You sign in either with your **Google account** ("Continue with Google") or with your **phone
+number**, verified by a one-time code. There are no passwords.
+
+With Google, we receive your Google account's **email address** and **name** from Google. We use
+the email address only to recognise your account when you sign in; we do not send you marketing
+email and do not show it to shops. We never see or store your Google password.
+
+For either method we also store an identifier issued by Google Firebase Authentication that links
+your device's sign-in to your account.
+
 ### Your phone number
 
-Signing in requires a phone number, verified by a one-time code. It is the only way we identify
-your account — there are no passwords and no email sign-in.
-
-We store the number itself, and an identifier issued by Google Firebase Authentication that links
-your device's sign-in to your account.
+Every account has a mobile number, because shops and shoppers need to reach each other about
+orders. If you sign in with a one-time code, the number is verified that way; if you sign in with
+Google, you type it in at registration.
 
 ### Your name
 
@@ -70,7 +80,7 @@ browsing activity outside the app. We do not sell or rent your data to anyone, f
 
 | Purpose | Data used |
 |---|---|
-| Sign you in and keep you signed in | phone number, Firebase identifier |
+| Sign you in and keep you signed in | phone number or Google email address, Firebase identifier |
 | Show nearby shops | location (or the one you pick manually) |
 | Place, fulfil and deliver orders | name, phone, delivery address, order contents |
 | Send order updates | notification token |
@@ -85,15 +95,17 @@ profiling on it.
 
 | Service | What it receives | Why |
 |---|---|---|
-| **Google Firebase** (Authentication, Cloud Messaging) | phone number, device notification token | verifies your sign-in code; delivers notifications |
+| **Google Firebase** (Authentication, Cloud Messaging) | phone number or Google account email, device notification token | verifies your sign-in; delivers notifications |
 | **Cloudinary** | images you upload | image hosting |
-| **Railway** | all app data, as our hosting provider | runs the server and database |
+| **Render** | all app data passing through the server | runs the server |
+| **Neon** | all app data, stored in the database | hosts the database |
 | **The shopkeeper you order from** | your name, phone, delivery address, order contents | they have to fulfil and deliver the order |
 
 We do not share your data with advertisers or data brokers. We disclose it otherwise only where
 the law requires it.
 
-Our servers and database are hosted outside India, so your data is stored and processed abroad.
+Our server and database are hosted outside India (in Singapore), so your data is stored and
+processed abroad.
 
 ---
 
@@ -117,9 +129,9 @@ not be told when your order status changes.
 
 **Camera and photos** — only ever used when you actively choose to add an image.
 
-**Deleting your account** — email **shashank3297@gmail.com** from, or naming, the phone number on the
-account. We will delete your name, phone number, addresses and notification tokens within 30
-days. Completed orders may be kept as a business record, with your personal details removed from
+**Deleting your account** — email **shashank3297@gmail.com** from, or naming, the phone number or
+Google email address on the account. We will delete your name, phone number, email address,
+addresses and notification tokens within 30 days. Completed orders may be kept as a business record, with your personal details removed from
 them.
 
 **A copy of your data** — ask at the same address and we will send what we hold about you.
@@ -129,8 +141,8 @@ them.
 ## Security
 
 Traffic between the app and our servers uses HTTPS; the apps refuse unencrypted connections.
-Sign-in relies on one-time codes verified by Google, so there is no password of yours for us to
-lose. Access to the production database is restricted to the developer.
+Sign-in is verified by Google (your Google account or a one-time code), so there is no password
+of yours for us to lose. Access to the production database is restricted to the developer.
 
 We are a small operation and will not pretend otherwise: no system is immune. If a breach affects
 your data, we will tell you.
